@@ -74,6 +74,11 @@ const CategoryForm = ({
         setLoading(false);
         return;
       }
+      setCategories?.((prev) =>
+        prev.map((c) =>
+          c.id === category.id ? { ...c, category: trimmedName } : c,
+        ),
+      );
       toast.success(t("updated"));
       resetForm?.();
     }
