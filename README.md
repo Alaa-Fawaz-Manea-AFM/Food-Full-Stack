@@ -4,8 +4,8 @@ A modern and responsive Full-Stack Food Ordering platform built with **Next.js**
 
 ## 🌐 Live Demo & Project Links
 
-- **Frontend Application:** [Visit Foodie](YOUR_FRONTEND_URL)
-- **Backend API:** [Backend Server](YOUR_BACKEND_URL)
+- **Frontend Application:** [Visit Foodie](https://food-full-stack-wczv.vercel.app/)
+- **Backend API:** [Backend Server](https://food-full-stack-nine.vercel.app/)
 
 ## ✨ Key Features
 
