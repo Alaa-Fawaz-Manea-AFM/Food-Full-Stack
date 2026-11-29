@@ -49,7 +49,7 @@ const Navbar = () => {
       </div>
 
       <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-        <section className="hidden lg:flex items-center gap-3 min-w-0">
+        <section className="hidden sm:flex items-center gap-3 min-w-0">
           <NavLink setIsOpen={setIsOpen} />
         </section>
 
