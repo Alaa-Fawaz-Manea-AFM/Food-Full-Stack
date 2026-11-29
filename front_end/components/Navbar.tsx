@@ -42,14 +42,14 @@ const Navbar = () => {
             className="w-10 h-10 object-contain shrink-0"
           />
 
-          <span className="text-2xl sm:text-3xl max-xxs:text-xl font-semibold hover:underline whitespace-nowrap">
+          <span className="text-2xl md:text-3xl max-xxs:text-xl font-semibold hover:underline whitespace-nowrap">
             Foodie
           </span>
         </Link>
       </div>
 
-      <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-        <section className="hidden sm:flex items-center gap-3 min-w-0">
+      <div className="flex items-center gap-2 md:gap-3 shrink-0">
+        <section className="hidden md:flex items-center gap-3 min-w-0">
           <NavLink setIsOpen={setIsOpen} />
         </section>
 

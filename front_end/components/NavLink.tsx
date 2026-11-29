@@ -50,7 +50,7 @@ const NavLink = ({ setIsOpen }: NavLinkProps) => {
       </Link>
 
       {user?.name ? (
-        <div className="flex gap-3 items-start flex-col sm:flex-row m:items-center min-w-0">
+        <div className="flex gap-3 items-start flex-col md:flex-row m:items-center min-w-0">
           <Link
             href="/order"
             onClick={closeMenu}
@@ -102,7 +102,7 @@ const NavLink = ({ setIsOpen }: NavLinkProps) => {
           </div>
         </div>
       ) : (
-        <div className="flex gap-3 items-start flex-col sm:flex-row sm:items-center">
+        <div className="flex gap-3 items-start flex-col md:flex-row md:items-center">
           <Link
             href="/log-in"
             onClick={closeMenu}
