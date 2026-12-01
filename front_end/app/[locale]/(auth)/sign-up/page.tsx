@@ -26,7 +26,7 @@ const SignUpPage = async () => {
 
         <Form_log_In_Up title="Sign Up" InputLog_In_Up={InputSignUp} />
 
-        <section className="flex items-center gap-2">
+        <section className="flex items-center">
           {t("alreadyHaveAccount")}
 
           <Link href="/log-in" className="text-custom-red font-semibold ml-1">

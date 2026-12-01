@@ -184,7 +184,11 @@ const Form_log_In_Up = ({ title, InputLog_In_Up }: IForm_log_In_Up) => {
       ))}
 
       <button
-        disabled={disable || (title === "Sign Up" && fulfilledCount < 3)}
+        disabled={
+          disable ||
+          title === "Log In" ||
+          (title === "Sign Up" && fulfilledCount < 3)
+        }
         type="submit"
         className={`${
           disable || (title === "Sign Up" && fulfilledCount < 3)

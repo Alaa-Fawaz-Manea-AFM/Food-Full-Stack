@@ -22,7 +22,7 @@ const LoginPage = () => {
         </Link>
         <h2 className="text-3xl text-center">{t("login")}</h2>
         <Form_log_In_Up title="Log In" InputLog_In_Up={InputLogIn} />
-        <section className="flex items-center gap-2">
+        <section className="flex items-center">
           {t("dontHaveAccount")}
 
           <Link href="/sign-up" className="text-custom-red font-semibold ml-1">
